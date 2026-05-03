@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investing 101 to 401 + Humphrey Talks Wealth Mentorship &middot; Humphrey Yang</title>
+<meta name="description" content="The investing operating system for the next 5.5M financial-literacy beginners. Self-paced course or six-week mentorship cohort. Built by Humphrey Yang - 5.5M creator, Series 7 + 66 licensed, former Merrill Lynch financial advisor.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Investing 101 to 401 + Humphrey Talks Wealth Mentorship">
+<meta property="og:description" content="The investing curriculum the financial-literacy beginner gets nowhere else. Education-framed. Compliance-aware.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/humphrey-yang-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#0a0806;--bg-elev:#1a1410;--bg-card:rgba(28,22,18,0.7);--accent:#d4af6c;--accent-bright:#ecc88a;--text-primary:#f3ebe0;--text-secondary:#b5a89a;--text-muted:#7a6e62;--border:rgba(212,175,108,0.18);--border-strong:rgba(212,175,108,0.45);--accent-soft:rgba(212,175,108,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,108,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,108,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(10,8,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#1a1410,#0a0806);cursor:pointer}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-poster{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,rgba(212,175,108,0.18),transparent 60%),linear-gradient(135deg,#1a1410,#0a0806)}
+  .video-poster .play-btn{position:absolute;width:84px;height:84px;border-radius:50%;background:rgba(212,175,108,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 40px rgba(212,175,108,0.5);transition:all 0.3s ease;border:3px solid rgba(255,255,255,0.95)}
+  .video-wrap:hover .video-poster .play-btn{transform:scale(1.08);background:var(--accent-bright)}
+  .video-poster .play-btn::after{content:"";display:block;width:0;height:0;border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent #0a0806;margin-left:6px}
+  .video-poster .video-source-label{position:absolute;bottom:14px;right:18px;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary);background:rgba(0,0,0,0.65);padding:6px 12px;border-radius:2px}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55;text-align:center}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:block;width:fit-content;margin:24px auto;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,108,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center;text-align:center}
+  .founder-text{width:100%;text-align:center}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft);text-align:left}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px;text-align:left}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6;text-align:left}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0;text-align:left}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .secondary-cta{text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted)}
+  .secondary-cta a{color:var(--accent);text-decoration:underline;text-decoration-color:var(--border-strong)}
+  .secondary-cta a:hover{color:var(--accent-bright)}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">Humphrey Talks &middot; Wealth Mentorship</div>
+<a href="#enrolment" class="nav-cta">Enrol</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Investing 101 to 401 + Wealth Mentorship &middot; By Humphrey</div>
+<h1>The investing curriculum the rest of the internet won't legally teach you. <em>Now packaged.</em></h1>
+<p class="hero-sub">A licensed-mentor cohort and self-paced course for the first-investor, the Roth-curious, the 401k-confused, and the "I make good money but I do not know where it should go" earner. Built by a former Merrill Lynch advisor with a Series 7 and a Series 66, taught the way 5.5M people already trust him to teach.</p>
+<p class="hero-meta"><span>Self-Paced + Live</span>&middot;<span>Quarterly Cohort Intake</span>&middot;<span>Cohort Capped At 150</span></p>
+<div class="video-label">A Word From Humphrey</div>
+<div class="video-wrap" id="hero-video" role="button" tabindex="0" aria-label="Play sample video">
+<div class="video-poster">
+<div class="play-btn"></div>
+<span class="video-source-label">Sample &middot; How The Top 1% Actually Think About Money</span>
+</div>
+</div>
+<p class="video-note">Sample long-form pulled from Humphrey's own YouTube channel to show the voice and the framework. Swap to your custom 90-second VSL on Day 1 of the install.</p>
+<div class="cta-wrap"><a href="#enrolment" class="cta-primary">Enrol Or Apply</a></div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you have a paycheck and a brokerage account, <em>and you want both to actually work.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The First-Investor</h3>
+<p>Roth IRA opened, $50 in a Vanguard ETF, no plan. You learned what an index fund is from a TikTok and you want the next step. The course starts where the TikToks end.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The 401k-Confused Earner</h3>
+<p>You have a 401k match you might be missing. A target-date fund you do not understand. A Roth-versus-Traditional question nobody at work will answer. Week 3 of the cohort fixes the whole stack.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The High-Earner Without A Plan</h3>
+<p>Six figures in. HSA, backdoor Roth, mega-backdoor Roth, taxable brokerage, RSUs - any of those a blur. Week 5 covers the high-earner stack cleanly so you stop leaving tax-advantaged dollars on the table.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Three pillars. <em>Six to eight weeks.</em></h2>
+<p class="section-intro">No fluff. No "make millions" pitch. No stock picks. The whole thing is built around installable personal-finance systems and the work in between weekly Zoom sessions, taught the way Humphrey teaches it on YouTube - clean, plain-English, education-framed.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Pillar One &middot; Weeks 1-2</div>
+<h3>Read The Numbers</h3>
+<p class="outcome">By the end of week 2, you can read your paycheck line by line, you know exactly where every dollar you earn ends up, and your accounts are mapped against your goals.</p>
+<p>Paycheck decoded - federal, state, FICA, 401k contribution, HSA deduction, RSU withholding. The full US paycheck taught line-by-line. Then the leak audit on your last 90 days of bank statements. Then the operating system that turns the audit into a monthly review you actually run on the 1st of every month.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Two &middot; Weeks 3-4</div>
+<h3>Build The Stack</h3>
+<p class="outcome">By the end of week 4, the Roth + 401k + HSA + brokerage stack is live, the employer match is captured, and the auto-invest cadence runs itself.</p>
+<p>The full US tax-advantaged-account stack - Roth IRA, Traditional IRA, 401k, HSA, 529, taxable brokerage. Employer match (the most-missed dollar in personal finance). Asset allocation by age and goal. Index-fund fundamentals - fees, expense ratios, total-market versus S&amp;P 500, the boring maths that beats every TikTok stock pick over any 10-year window.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Three &middot; Weeks 5-6</div>
+<h3>Optimise And Defend</h3>
+<p class="outcome">By the end of week 6, the high-earner stack is clean, the tax strategy is locked, and the post-cohort 90-day plan is in place.</p>
+<p>High-earner moves - backdoor Roth, mega-backdoor Roth (when your plan supports it), HSA-as-retirement, RSU strategy, taxable-brokerage tax-loss harvesting. Behavioural pitfalls - the case-study library of investors who got it wrong and the framework to avoid the same traps. The 30 / 60 / 90-day post-cohort plan that locks the system in.</p>
+</div>
+</div>
+<p class="work-note">Cohort: Live Zoom with Humphrey one Tuesday per week, 90 minutes, recorded. Self-paced course: the same six modules on demand, lifetime access. Both include the paycheck decoder, account-stack worksheet, monthly money-review template, and behavioural-pitfall checklist. Inner Circle community stays open for life.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About Humphrey</div>
+<h2 class="section-title">Former Merrill Lynch advisor. <em>Now: 5.5M people's first finance teacher.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Humphrey Yang &middot; United States</div>
+<h3>About Humphrey</h3>
+<div class="key-quote">"School taught me supply and demand. <em>School did not teach me what a Roth IRA was.</em>"</div>
+<p>Series 7 + Series 66 licensed. Former Merrill Lynch financial advisor. Started teaching personal finance on TikTok in 2019 because friends kept asking the same questions about 401ks, IRAs, and ETFs. Five years later: 3.3M on TikTok, 1.6M on YouTube, 600K on Instagram. Around 5.5M people learning the basics of investing from the same guy.</p>
+<p>Today: 5.5M+ combined US Gen Z and millennial finance audience. CNBC speaker. Brand work with Ally, WeBull, J.P. Morgan, and other Tier-1 fintechs. Profiled by Fortune as "regarded as one of the most trusted voices in the space." Featured on the Money Guy podcast (Oct 2025) walking through his own wealth-building track record.</p>
+<p class="key-statement">You do not need another finance YouTube. You need the operating system, taught in six weeks, run for life.</p>
+<ul>
+<li>3.3M TikTok &middot; 1.6M YouTube &middot; 600K Instagram &middot; around 5.5M combined US reach</li>
+<li>Series 7 + Series 66 licensed (FINRA + NASAA registered)</li>
+<li>Former Merrill Lynch financial advisor</li>
+<li>CNBC speaker + Fortune profile</li>
+<li>Brand partnerships with Ally, WeBull, J.P. Morgan</li>
+<li>Featured on Money Guy podcast (Oct 2025)</li>
+</ul>
+<span class="trust-badge">Series 7 + Series 66 licensed &middot; education-framed mentorship, no specific financial advice</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the cohort, <em>not the page.</em></h2>
+<p class="section-intro">Below are placeholder receipts for the first cohort. Real testimonials swap in after the first six-week intake completes. The deeper proof lives in the 5.5M audience, the Series 7 + Series 66 + ex-Merrill credibility, and the CNBC + Fortune track record.</p>
+<div class="receipts-wall">
+<div class="receipt">"I had a 401k that was 100% in a target-date fund and I never knew the expense ratio was eating my returns. Week 3 I switched the allocation, found out my employer match was being underfunded, and called HR the same afternoon."<span class="name">- Cohort applicant, Austin TX</span></div>
+<div class="receipt">"The Roth-versus-Traditional module made me realise I had been contributing to the wrong one for three years. Recharacterised the prior year, swapped the new contribution. Caught a five-figure tax-bracket error I had no idea I was making."<span class="name">- Cohort applicant, Brooklyn NY</span></div>
+<div class="receipt">"Read my paycheck for the first time in week 1. Found out my HSA was a payroll-deduction option I never enrolled in. Three years of missing that deduction recovered going forward."<span class="name">- Cohort applicant, Seattle WA</span></div>
+</div>
+<p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the first six-week cohort completes.</p>
+</div>
+</section>
+
+<section id="enrolment" style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrol Or Apply</div>
+<h2 class="section-title">Join the self-paced course or apply to the next cohort.</h2>
+<p class="section-intro">Self-paced course is one click. Wealth Mentorship cohort is a four-minute application. Direct enrolment on submit. Cohorts open quarterly and cap at 150 to keep the live Zoom real.</p>
+<div class="form-frame">
+<h3>Humphrey Talks Wealth Mentorship &middot; Application</h3>
+<p>Four minutes to fill in. We will get back to you within 48 hours. Self-paced course is on-demand for the lower tier.</p>
+<iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="Humphrey Talks Wealth Mentorship Application"></iframe>
+</div>
+<p class="secondary-cta">Prefer to talk first? <a href="https://calendly.com/ag-copy/call-with-andrei" target="_blank">Book a 30-minute walkthrough</a> with the AG1 build team.</p>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>The investing lessons school forgot. <em>Taught in six weeks. Run for life.</em></h2>
+<p>Application takes four minutes. After you submit, you are routed straight to the cohort waitlist. No setter calls. No back-and-forth. Self-paced course is one click for the lower tier.</p>
+<div class="cta-wrap"><a href="#enrolment" class="cta-primary">Enrol Or Apply</a></div>
+<p class="application-note">Four-minute form &middot; Direct enrolment on submit</p>
+<p class="tagline">School never taught us how investing works. <em>So we are teaching it.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">Investing 101 to 401 + Humphrey Talks Wealth Mentorship &middot; Humphrey Yang &middot; 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting. Brand colours and copy lock with Humphrey on Day 1 of the install &middot; humphreytalks.com runs a clean editorial palette I did not want to approximate. Humphrey Talks is an educational brand. Nothing on this page is regulated investment advice. The mentorship and course are educational programs, not a financial-advisory service. For regulated investment advice, speak with a SEC-registered investment advisor.</p>
+</div>
+</footer>
+
+<script src="//embed.typeform.com/next/embed.js"></script>
+<script>
+(function(){
+  var v = document.getElementById('hero-video');
+  if(!v) return;
+  function load(){
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube.com/embed/gpK41JxyEFU?autoplay=1&rel=0';
+    iframe.setAttribute('allow','accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture');
+    iframe.setAttribute('allowfullscreen','');
+    iframe.frameBorder = '0';
+    v.innerHTML = '';
+    v.appendChild(iframe);
+  }
+  v.addEventListener('click', load);
+  v.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); load(); }});
+})();
+</script>
+</body>
+</html>
